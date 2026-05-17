@@ -41,3 +41,8 @@ keymap("n", "<leader>to", "<cmd>tabnew<CR>", { desc = "Open new tab" })
 
 -- Save
 keymap("n", "<leader>w", "<cmd>w<CR>", { desc = "Save file" })
+
+-- Yank all
+vim.keymap.set("n", "<leader>aa", 'ggVG"+y', {
+  desc = "Yank entire file to clipboard",
+})
